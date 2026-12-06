@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T00:31:15.613217+00:00",
+  "timestamp": "2026-12-06T08:04:52.884181+00:00",
   "date": "Sunday, December 06 2026",
   "market_status": "CLOSED",
   "market_bias": "NEUTRAL",
@@ -144,6 +144,35 @@
         "high": 45,
         "samples": 56,
         "median": 36.9
+      }
+    },
+    {
+      "ticker": "RKLB",
+      "price": 55.93,
+      "change": -6.98,
+      "volume": 11644700,
+      "expiry": "2026-12-11",
+      "dte": 5,
+      "pcr_vol": 0.48,
+      "pcr_oi": 0.61,
+      "gex": 1.14,
+      "gex_regime": "POSITIVE",
+      "call_premium": 2.72,
+      "put_premium": 1.68,
+      "unusual": true,
+      "score": 4,
+      "direction": "BULLISH",
+      "call_vol": 14800,
+      "put_vol": 7170,
+      "expiry_next_week": "2026-12-18",
+      "dte_next_week": 12,
+      "score_next_week": 4,
+      "direction_next_week": "BEARISH",
+      "recovery_rsi": {
+        "low": 35,
+        "high": 40,
+        "samples": 63,
+        "median": 37.7
       }
     },
     {
@@ -685,12 +714,6 @@
       "score_next_week": 0,
       "direction_next_week": "NEUTRAL",
       "recovery_rsi": null
-    },
-    {
-      "ticker": "RKLB",
-      "error": "database is locked",
-      "score": 0,
-      "direction": "NEUTRAL"
     }
   ],
   "top_picks": [
