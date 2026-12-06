@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T17:01:40.601799+00:00",
+  "timestamp": "2026-12-06T23:15:37.585844+00:00",
   "date": "Sunday, December 06 2026",
   "market_status": "CLOSED",
   "market_bias": "NEUTRAL",
@@ -55,7 +55,7 @@
       "recovery_rsi": {
         "low": 35,
         "high": 40,
-        "samples": 66,
+        "samples": 65,
         "median": 37.9
       }
     },
@@ -142,8 +142,8 @@
       "recovery_rsi": {
         "low": 40,
         "high": 45,
-        "samples": 56,
-        "median": 36.9
+        "samples": 57,
+        "median": 36.5
       }
     },
     {
@@ -171,8 +171,8 @@
       "recovery_rsi": {
         "low": 35,
         "high": 40,
-        "samples": 63,
-        "median": 37.7
+        "samples": 62,
+        "median": 37.5
       }
     },
     {
@@ -432,8 +432,8 @@
       "recovery_rsi": {
         "low": 40,
         "high": 45,
-        "samples": 63,
-        "median": 36.8
+        "samples": 62,
+        "median": 36.7
       }
     },
     {
@@ -742,7 +742,7 @@
       "recovery_rsi": {
         "low": 35,
         "high": 40,
-        "samples": 66,
+        "samples": 65,
         "median": 37.9
       }
     },
