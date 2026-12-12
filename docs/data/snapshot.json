@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T03:36:06.808799+00:00",
+  "timestamp": "2026-12-12T18:55:03.231546+00:00",
   "date": "Saturday, December 12 2026",
   "market_status": "CLOSED",
   "market_bias": "NEUTRAL",
@@ -128,7 +128,7 @@
       "pcr_oi": 0.86,
       "gex": 3.8,
       "gex_regime": "POSITIVE",
-      "call_premium": 40.24,
+      "call_premium": 40.58,
       "put_premium": 5.22,
       "unusual": true,
       "score": 5,
@@ -183,16 +183,16 @@
       "expiry": "2026-12-18",
       "dte": 6,
       "pcr_vol": 0.44,
-      "pcr_oi": 1.11,
-      "gex": 12.07,
+      "pcr_oi": 1.14,
+      "gex": 9.61,
       "gex_regime": "POSITIVE",
       "call_premium": 3.32,
-      "put_premium": 0.81,
+      "put_premium": 0.82,
       "unusual": false,
       "score": 4,
       "direction": "BULLISH",
       "call_vol": 10688,
-      "put_vol": 4684,
+      "put_vol": 4701,
       "expiry_next_week": "2026-12-24",
       "dte_next_week": 12,
       "score_next_week": 4,
@@ -289,6 +289,35 @@
         "high": 40,
         "samples": 62,
         "median": 36.8
+      }
+    },
+    {
+      "ticker": "RKLB",
+      "price": 55.84,
+      "change": -1.46,
+      "volume": 11261500,
+      "expiry": "2026-12-18",
+      "dte": 6,
+      "pcr_vol": 0.66,
+      "pcr_oi": 0.87,
+      "gex": 0.24,
+      "gex_regime": "POSITIVE",
+      "call_premium": 1.94,
+      "put_premium": 19.72,
+      "unusual": false,
+      "score": 3,
+      "direction": "BULLISH",
+      "call_vol": 14160,
+      "put_vol": 9387,
+      "expiry_next_week": "2026-12-24",
+      "dte_next_week": 12,
+      "score_next_week": 3,
+      "direction_next_week": "BULLISH",
+      "recovery_rsi": {
+        "low": 35,
+        "high": 40,
+        "samples": 58,
+        "median": 36.2
       }
     },
     {
@@ -656,12 +685,6 @@
       "score_next_week": 4,
       "direction_next_week": "BULLISH",
       "recovery_rsi": null
-    },
-    {
-      "ticker": "RKLB",
-      "error": "database is locked",
-      "score": 0,
-      "direction": "NEUTRAL"
     },
     {
       "ticker": "PANW",
