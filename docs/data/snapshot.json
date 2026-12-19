@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T18:49:18.574020+00:00",
+  "timestamp": "2026-12-19T21:46:08.656781+00:00",
   "date": "Saturday, December 19 2026",
   "market_status": "CLOSED",
   "market_bias": "BULLISH",
@@ -30,7 +30,7 @@
     "recovery_rsi": {
       "low": 30,
       "high": 35,
-      "samples": 48,
+      "samples": 47,
       "median": 34.1
     }
   },
@@ -62,35 +62,6 @@
         "high": 40,
         "samples": 58,
         "median": 37.5
-      }
-    },
-    {
-      "ticker": "RKLB",
-      "price": 59.93,
-      "change": 5.6,
-      "volume": 25057800,
-      "expiry": "2026-12-24",
-      "dte": 5,
-      "pcr_vol": 0.19,
-      "pcr_oi": 0.86,
-      "gex": 3.03,
-      "gex_regime": "POSITIVE",
-      "call_premium": 3.91,
-      "put_premium": 0.35,
-      "unusual": true,
-      "score": 5,
-      "direction": "BULLISH",
-      "call_vol": 24151,
-      "put_vol": 4489,
-      "expiry_next_week": "2026-12-31",
-      "dte_next_week": 12,
-      "score_next_week": 4,
-      "direction_next_week": "BULLISH",
-      "recovery_rsi": {
-        "low": 40,
-        "high": 45,
-        "samples": 61,
-        "median": 36.4
       }
     },
     {
@@ -235,7 +206,7 @@
         "low": 35,
         "high": 40,
         "samples": 57,
-        "median": 36.0
+        "median": 35.9
       }
     },
     {
@@ -481,12 +452,12 @@
       "pcr_oi": 0.63,
       "gex": 5.94,
       "gex_regime": "POSITIVE",
-      "call_premium": 122.49,
+      "call_premium": 122.5,
       "put_premium": 0.97,
       "unusual": true,
       "score": 5,
       "direction": "BULLISH",
-      "call_vol": 35373,
+      "call_vol": 35374,
       "put_vol": 8429,
       "expiry_next_week": "2026-12-28",
       "dte_next_week": 9,
@@ -553,8 +524,8 @@
       "recovery_rsi": {
         "low": 40,
         "high": 45,
-        "samples": 59,
-        "median": 36.1
+        "samples": 60,
+        "median": 35.9
       }
     },
     {
@@ -568,12 +539,12 @@
       "pcr_oi": 0.9,
       "gex": 4.37,
       "gex_regime": "POSITIVE",
-      "call_premium": 27.67,
+      "call_premium": 27.75,
       "put_premium": 5.41,
       "unusual": true,
       "score": 4,
       "direction": "BULLISH",
-      "call_vol": 32622,
+      "call_vol": 32630,
       "put_vol": 22438,
       "expiry_next_week": "2026-12-28",
       "dte_next_week": 9,
@@ -754,6 +725,12 @@
       "score_next_week": 2,
       "direction_next_week": "BULLISH",
       "recovery_rsi": null
+    },
+    {
+      "ticker": "RKLB",
+      "error": "database is locked",
+      "score": 0,
+      "direction": "NEUTRAL"
     }
   ],
   "top_picks": [
@@ -787,35 +764,6 @@
       }
     },
     {
-      "ticker": "RKLB",
-      "price": 59.93,
-      "change": 5.6,
-      "volume": 25057800,
-      "expiry": "2026-12-24",
-      "dte": 5,
-      "pcr_vol": 0.19,
-      "pcr_oi": 0.86,
-      "gex": 3.03,
-      "gex_regime": "POSITIVE",
-      "call_premium": 3.91,
-      "put_premium": 0.35,
-      "unusual": true,
-      "score": 5,
-      "direction": "BULLISH",
-      "call_vol": 24151,
-      "put_vol": 4489,
-      "expiry_next_week": "2026-12-31",
-      "dte_next_week": 12,
-      "score_next_week": 4,
-      "direction_next_week": "BULLISH",
-      "recovery_rsi": {
-        "low": 40,
-        "high": 45,
-        "samples": 61,
-        "median": 36.4
-      }
-    },
-    {
       "ticker": "CSCO",
       "price": 130.97,
       "change": 4.59,
@@ -842,6 +790,35 @@
         "high": 35,
         "samples": 51,
         "median": 35.5
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "price": 393.33,
+      "change": 4.6,
+      "volume": 57212900,
+      "expiry": "2026-12-21",
+      "dte": 2,
+      "pcr_vol": 0.69,
+      "pcr_oi": 0.81,
+      "gex": 14.7,
+      "gex_regime": "POSITIVE",
+      "call_premium": 55.92,
+      "put_premium": 11.48,
+      "unusual": true,
+      "score": 5,
+      "direction": "BULLISH",
+      "call_vol": 123908,
+      "put_vol": 85993,
+      "expiry_next_week": "2026-12-28",
+      "dte_next_week": 9,
+      "score_next_week": 5,
+      "direction_next_week": "BULLISH",
+      "recovery_rsi": {
+        "low": 40,
+        "high": 45,
+        "samples": 59,
+        "median": 37.0
       }
     }
   ]
