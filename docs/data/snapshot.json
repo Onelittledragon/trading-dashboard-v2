@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T08:34:10.664524+00:00",
+  "timestamp": "2026-12-19T14:36:50.528773+00:00",
   "date": "Saturday, December 19 2026",
   "market_status": "CLOSED",
   "market_bias": "BULLISH",
@@ -35,35 +35,6 @@
     }
   },
   "tickers": [
-    {
-      "ticker": "NVDA",
-      "price": 141.22,
-      "change": 2.5,
-      "volume": 377201600,
-      "expiry": "2026-12-21",
-      "dte": 2,
-      "pcr_vol": 0.41,
-      "pcr_oi": 0.6,
-      "gex": 47.16,
-      "gex_regime": "POSITIVE",
-      "call_premium": 121.89,
-      "put_premium": 11.93,
-      "unusual": true,
-      "score": 5,
-      "direction": "BULLISH",
-      "call_vol": 491802,
-      "put_vol": 202469,
-      "expiry_next_week": "2026-12-28",
-      "dte_next_week": 9,
-      "score_next_week": 5,
-      "direction_next_week": "BULLISH",
-      "recovery_rsi": {
-        "low": 35,
-        "high": 40,
-        "samples": 58,
-        "median": 37.5
-      }
-    },
     {
       "ticker": "RKLB",
       "price": 59.93,
@@ -754,38 +725,15 @@
       "score_next_week": 2,
       "direction_next_week": "BULLISH",
       "recovery_rsi": null
+    },
+    {
+      "ticker": "NVDA",
+      "error": "database is locked",
+      "score": 0,
+      "direction": "NEUTRAL"
     }
   ],
   "top_picks": [
-    {
-      "ticker": "NVDA",
-      "price": 141.22,
-      "change": 2.5,
-      "volume": 377201600,
-      "expiry": "2026-12-21",
-      "dte": 2,
-      "pcr_vol": 0.41,
-      "pcr_oi": 0.6,
-      "gex": 47.16,
-      "gex_regime": "POSITIVE",
-      "call_premium": 121.89,
-      "put_premium": 11.93,
-      "unusual": true,
-      "score": 5,
-      "direction": "BULLISH",
-      "call_vol": 491802,
-      "put_vol": 202469,
-      "expiry_next_week": "2026-12-28",
-      "dte_next_week": 9,
-      "score_next_week": 5,
-      "direction_next_week": "BULLISH",
-      "recovery_rsi": {
-        "low": 35,
-        "high": 40,
-        "samples": 58,
-        "median": 37.5
-      }
-    },
     {
       "ticker": "RKLB",
       "price": 59.93,
@@ -842,6 +790,35 @@
         "high": 35,
         "samples": 51,
         "median": 35.5
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "price": 393.33,
+      "change": 4.6,
+      "volume": 57212900,
+      "expiry": "2026-12-21",
+      "dte": 2,
+      "pcr_vol": 0.69,
+      "pcr_oi": 0.81,
+      "gex": 14.7,
+      "gex_regime": "POSITIVE",
+      "call_premium": 55.92,
+      "put_premium": 11.48,
+      "unusual": true,
+      "score": 5,
+      "direction": "BULLISH",
+      "call_vol": 123908,
+      "put_vol": 85993,
+      "expiry_next_week": "2026-12-28",
+      "dte_next_week": 9,
+      "score_next_week": 5,
+      "direction_next_week": "BULLISH",
+      "recovery_rsi": {
+        "low": 40,
+        "high": 45,
+        "samples": 59,
+        "median": 37.0
       }
     }
   ]
