@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T19:44:26.985873+00:00",
+  "timestamp": "2026-12-20T22:53:54.993481+00:00",
   "date": "Sunday, December 20 2026",
   "market_status": "CLOSED",
   "market_bias": "BULLISH",
@@ -62,35 +62,6 @@
         "high": 40,
         "samples": 58,
         "median": 37.5
-      }
-    },
-    {
-      "ticker": "RKLB",
-      "price": 59.93,
-      "change": 5.6,
-      "volume": 25057800,
-      "expiry": "2026-12-24",
-      "dte": 4,
-      "pcr_vol": 0.19,
-      "pcr_oi": 0.86,
-      "gex": 3.06,
-      "gex_regime": "POSITIVE",
-      "call_premium": 3.91,
-      "put_premium": 0.35,
-      "unusual": true,
-      "score": 5,
-      "direction": "BULLISH",
-      "call_vol": 24151,
-      "put_vol": 4489,
-      "expiry_next_week": "2026-12-31",
-      "dte_next_week": 11,
-      "score_next_week": 4,
-      "direction_next_week": "BULLISH",
-      "recovery_rsi": {
-        "low": 40,
-        "high": 45,
-        "samples": 61,
-        "median": 36.4
       }
     },
     {
@@ -749,6 +720,12 @@
       "score_next_week": 4,
       "direction_next_week": "BULLISH",
       "recovery_rsi": null
+    },
+    {
+      "ticker": "RKLB",
+      "error": "database is locked",
+      "score": 0,
+      "direction": "NEUTRAL"
     }
   ],
   "top_picks": [
@@ -782,35 +759,6 @@
       }
     },
     {
-      "ticker": "RKLB",
-      "price": 59.93,
-      "change": 5.6,
-      "volume": 25057800,
-      "expiry": "2026-12-24",
-      "dte": 4,
-      "pcr_vol": 0.19,
-      "pcr_oi": 0.86,
-      "gex": 3.06,
-      "gex_regime": "POSITIVE",
-      "call_premium": 3.91,
-      "put_premium": 0.35,
-      "unusual": true,
-      "score": 5,
-      "direction": "BULLISH",
-      "call_vol": 24151,
-      "put_vol": 4489,
-      "expiry_next_week": "2026-12-31",
-      "dte_next_week": 11,
-      "score_next_week": 4,
-      "direction_next_week": "BULLISH",
-      "recovery_rsi": {
-        "low": 40,
-        "high": 45,
-        "samples": 61,
-        "median": 36.4
-      }
-    },
-    {
       "ticker": "CSCO",
       "price": 130.97,
       "change": 4.59,
@@ -837,6 +785,35 @@
         "high": 35,
         "samples": 51,
         "median": 35.5
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "price": 393.33,
+      "change": 4.6,
+      "volume": 57212900,
+      "expiry": "2026-12-21",
+      "dte": 1,
+      "pcr_vol": 0.69,
+      "pcr_oi": 0.81,
+      "gex": 14.81,
+      "gex_regime": "POSITIVE",
+      "call_premium": 55.92,
+      "put_premium": 11.48,
+      "unusual": true,
+      "score": 5,
+      "direction": "BULLISH",
+      "call_vol": 123908,
+      "put_vol": 85993,
+      "expiry_next_week": "2026-12-28",
+      "dte_next_week": 8,
+      "score_next_week": 5,
+      "direction_next_week": "BULLISH",
+      "recovery_rsi": {
+        "low": 40,
+        "high": 45,
+        "samples": 59,
+        "median": 37.0
       }
     }
   ]
