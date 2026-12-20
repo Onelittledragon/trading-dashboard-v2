@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T04:59:38.152567+00:00",
+  "timestamp": "2026-12-20T10:43:28.930379+00:00",
   "date": "Sunday, December 20 2026",
   "market_status": "CLOSED",
   "market_bias": "BULLISH",
@@ -30,7 +30,7 @@
     "recovery_rsi": {
       "low": 30,
       "high": 35,
-      "samples": 47,
+      "samples": 48,
       "median": 34.1
     }
   },
@@ -235,7 +235,7 @@
         "low": 35,
         "high": 40,
         "samples": 57,
-        "median": 35.9
+        "median": 36.0
       }
     },
     {
@@ -481,12 +481,12 @@
       "pcr_oi": 0.63,
       "gex": 5.81,
       "gex_regime": "POSITIVE",
-      "call_premium": 122.5,
+      "call_premium": 122.49,
       "put_premium": 0.97,
       "unusual": true,
       "score": 5,
       "direction": "BULLISH",
-      "call_vol": 35374,
+      "call_vol": 35373,
       "put_vol": 8429,
       "expiry_next_week": "2026-12-28",
       "dte_next_week": 8,
@@ -553,8 +553,8 @@
       "recovery_rsi": {
         "low": 40,
         "high": 45,
-        "samples": 60,
-        "median": 35.9
+        "samples": 59,
+        "median": 36.1
       }
     },
     {
@@ -568,12 +568,12 @@
       "pcr_oi": 0.9,
       "gex": 4.44,
       "gex_regime": "POSITIVE",
-      "call_premium": 27.75,
+      "call_premium": 27.67,
       "put_premium": 5.41,
       "unusual": true,
       "score": 4,
       "direction": "BULLISH",
-      "call_vol": 32630,
+      "call_vol": 32622,
       "put_vol": 22438,
       "expiry_next_week": "2026-12-28",
       "dte_next_week": 8,
