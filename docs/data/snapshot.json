@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T19:05:36.752435+00:00",
+  "timestamp": "2026-12-26T22:45:39.525684+00:00",
   "date": "Saturday, December 26 2026",
   "market_status": "CLOSED",
   "market_bias": "BULLISH",
@@ -321,8 +321,8 @@
       "recovery_rsi": {
         "low": 35,
         "high": 40,
-        "samples": 53,
-        "median": 37.8
+        "samples": 51,
+        "median": 37.4
       }
     },
     {
